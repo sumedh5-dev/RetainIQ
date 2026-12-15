@@ -1,0 +1,38 @@
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python cache and compiled files
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+
+# VS Code local configuration
+.vscode/
+
+# Log files
+*.log
+
+# Operating system generated files
+.DS_Store
+Thumbs.db
+
+# Python testing caches
+.pytest_cache/
+.coverage
+
+# Python build artifacts
+build/
+dist/
+*.egg-info/
